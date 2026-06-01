@@ -1,0 +1,26 @@
+{
+    "1": {
+        "id": 1,
+        "nome": "Notebook Julia",
+        "marca": "Dell",
+        "modelo": "Inspiron 15 3000",
+        "tipo": "Notebook",
+        "sistema_operacional": "Windows 11",
+        "localizacao": "Quarto 1",
+        "responsavel": "Julia",
+        "vulnerabilidades": [
+            {
+                "descricao": "Senha fraca",
+                "categoria": "Autenticação",
+                "severidade": "Alta",
+                "status": "Ativo"
+            },
+            {
+                "descricao": "Sem antivírus",
+                "categoria": "Malware",
+                "severidade": "Alta",
+                "status": "Ativo"
+            }
+        ]
+    }
+}
